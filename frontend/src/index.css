@@ -1,0 +1,38 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* THEMES */
+body.light {
+  background-color: #f4f6f8;
+  color: #000;
+}
+
+body.dark {
+  background-color: #0b0f19;
+  color: #fff;
+}
+
+/* cards */
+.card {
+  background-color: inherit;
+}
+
+/* inputs */
+body.dark input {
+  background: #1c1f2a;
+  color: white;
+}
+
+body.light input {
+  background: #eee;
+  color: black;
+}
